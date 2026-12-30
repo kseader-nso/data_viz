@@ -1,0 +1,18 @@
+Product,Image-angle / polar angle,Solar-rotation removal,Network merging,Velocity data,Magnetogram data,Magnetic zero point,Magnetic scaling,Data (re)mapping/weighting,Pole filling,Duty cycle / data quality,Long time series
+Network Merged Spherical Harmonic Time Series,1,0,1,1,0,0,0,0,0,1,1
+Global Zonal Flows,0,0,0,0,0,0,0,0,0,0,0
+m-Averaged Mode frequencies and Legendre Coefficients,0,1,1,1,0,0,0,0,0,0,1
+m-Averaged Mode frequencies and Clebsh-Gordon Coefficients,0,1,1,1,0,0,0,0,0,0,1
+m-Averaged Mode frequencies and Ritzwoller-Lavely Coefficients,0,1,1,1,0,0,0,0,0,0,1
+Oscillation Mode Parameters,0,1,1,1,0,0,0,0,0,0,1
+Fitted mode Parameters and Related Uncertainties,1,1,1,1,0,0,0,0,0,1,0
+Depth-dependent (Inverted) Zonal and Meridional Velocities,1,1,1,1,0,0,0,0,0,1,0
+Integral Carrington Rotation Velocities at Fixed Depths,0,0,0,0,0,0,0,1,0,0,0
+Near-Real-Time (NRT) Farside Maps,1,1,0,1,1,0,0,0,0,0,1
+Integral Carrington Rotation Variance Magnetic Field Maps,1,0,1,0,1,1,1,1,0,0,0
+Integral Carrington Rotation Magnetic Field Maps,1,0,1,0,1,1,1,1,1,0,0
+Near-Real-Time (NRT) Carrington Rotation Magnetic Field Maps,1,0,1,0,1,1,1,1,1,0,0
+Global Coronal Magnetic Field Extrapolations,0,0,0,0,0,0,0,0,0,0,0
+Polar Mean-field Time Series,0,0,1,0,0,1,1,0,0,0,0
+Full-disk Mean-field Time Series (Signed and Unsigned Magnetic Field Flux),0,0,1,0,0,1,1,0,0,0,0
+Time Distance (TBD),0,0,0,0,0,0,0,0,0,0,0
